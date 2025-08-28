@@ -1,0 +1,76 @@
+name: myfirst_app
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: English
+      fonts:
+        - asset: assets/fonts/Inconsolata-Regular.ttf
+        - asset: assets/fonts/Inconsolata-Bold.ttf
+
+    - family: Title
+      fonts:
+        - asset: assets/fonts/Exo2-Regular.ttf
+        - asset: assets/fonts/Exo2-Bold.ttf
+
+    - family: Myanmar
+      fonts:
+        - asset: assets/fonts/Padauk-Regular.ttf
+        - asset: assets/fonts/Padauk-Bold.ttf
+
+    - family: NotoSan
+      fonts:
+        - asset: assets/fonts/NotoSansMyanmar-Regular.ttf
+        - asset: assets/fonts/NotoSansMyanmar-Bold.ttf
+
+
+#  fonts:
+#    - family: English
+#      fonts:
+#        -assets: assets/fonts/Inconsolata-Regular.ttf
+#        -assets: assets/fonts/Inconsolata-Bold.ttf
+#
+#    - family: Title
+#      fonts:
+#        -asset: assets/fonts/Exo2-Regular.ttf
+#        -asset: assets/fonts/Exo2-Bold.ttf
+#
+#    - family: Myanmar
+#      fonts:
+#        -assets/fonts/Padauk-Regular.ttf
+#        -assets/fonts/Padauk-Bold.ttf
+#    - family: NotoSan
+#      fonts:
+#        -assets/fonts/NotoSansMyanmar-Regular.ttf
+#        -assets/fonts/NotoSansMyanmar-Bold.ttf
+
+
